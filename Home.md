@@ -1,3 +1,4 @@
+<img src="https://github.com/lostredfire/TrainACroqueta/assets/63705225/304f56e8-864a-481a-aff3-fdd24df7346c" width="300">
 Welcome to the Train A Croqueta wiki!
 
 This is my undergraduate thesis project.
